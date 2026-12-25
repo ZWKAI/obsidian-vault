@@ -1,6 +1,22 @@
 ## 需求文档：
-飞书：[https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd](https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd)
-密码：U411816
+global 合作伙伴：[https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd](https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd)
+Password：U411816
+
+用户域：[CoGoGlobal 合作伙伴 - 用户体系 - 一期 ](https://cogolinks.feishu.cn/wiki/E3XGwDIyhiQmr8kBEeycdbh0nub)
+Password: #14g3843
 
 
-U411816
+
+
+
+## 数据库
+### test
+
+postgresql://global_partner_test01@22.50.2.53:5432/global_test
+
+用户：global_partner_test01/c6779bEC0a1Z
+
+### dev
+postgresql://global_partner_dev01@22.50.2.53:5432/global_dev
+
+用户：global_partner_dev01/56c980EBBa1Z 
