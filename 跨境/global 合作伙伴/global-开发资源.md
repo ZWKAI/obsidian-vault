@@ -1,3 +1,7 @@
+## 代码
+代理商平台：http://gitlab.suixingpay.com/global/global-partner 
+代理商平台-前端：http://gitlab.suixingpay.com/global/global-partner-front 
+
 
 ## 数据库
 ### test
