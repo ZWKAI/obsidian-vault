@@ -1,6 +1,6 @@
 ## 需求文档：
 global 合作伙伴：[https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd](https://cogolinks.feishu.cn/wiki/HPVQwqGEEiQ5EnkGgFjc7Hoonzd)
-Password：U411816
+Password：U4118&16
 
 用户域：[CoGoGlobal 合作伙伴 - 用户体系 - 一期 ](https://cogolinks.feishu.cn/wiki/E3XGwDIyhiQmr8kBEeycdbh0nub)
 Password: #14g3843
